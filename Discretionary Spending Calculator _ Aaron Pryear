@@ -1,0 +1,22 @@
+# Aaron Pryear
+# COP1000
+# Module 1 - Calculate Discretionary Spending Assignment
+
+print ("Welcome to the Discretionary Spending Calculator!")
+Rent = float(input("Please enter how much you pay monthly for rent."))
+Utilities = float(input("Please enter how much you pay monthly for utilities."))
+Groceries = float(input("Please enter how much you pay monthly for groceries."))
+
+billSum= Rent+Utilities+Groceries
+
+print(billSum)
+print("is the dollar amount you will spend this month to pay your bills!")
+
+mWage= float(input("Please enter how much money you will earn this month."))
+
+dSpending= mWage-billSum
+
+print(dSpending)
+print("is the dollar amount you are able to discretionally spend this month!")
+
+print("Thank you for using the Discretionary Spending Calculator!")
